@@ -1,0 +1,14 @@
+@model ProductInventory.Models.Product
+
+<h2>Edit Product</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="ProductId" />
+
+    Name: <input asp-for="Name" /><br/>
+    Price: <input asp-for="Price" /><br/>
+    Quantity: <input asp-for="Quantity" /><br/>
+    Category: <input asp-for="Category" /><br/>
+
+    <button type="submit">Update</button>
+</form>

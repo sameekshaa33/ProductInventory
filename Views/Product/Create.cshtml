@@ -1,0 +1,13 @@
+@model ProductInventory.Models.Product
+
+<h2>Add Product</h2>
+
+<form method="post">
+    Id: <input asp-for="ProductId" /><br/>
+    Name: <input asp-for="Name" /><br/>
+    Price: <input asp-for="Price" /><br/>
+    Quantity: <input asp-for="Quantity" /><br/>
+    Category: <input asp-for="Category" /><br/>
+
+    <button type="submit">Save</button>
+</form>

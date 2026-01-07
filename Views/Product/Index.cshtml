@@ -1,0 +1,31 @@
+@model List<ProductInventory.Models.Product>
+
+<h2>Product Inventory</h2>
+
+<a href="/Product/Create">Add Product</a>
+
+<table border="1">
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Qty</th>
+        <th>Category</th>
+        <th>Actions</th>
+    </tr>
+
+@foreach (var p in Model)
+{
+    <tr>
+        <td>@p.ProductId</td>
+        <td>@p.Name</td>
+        <td>@p.Price</td>
+        <td>@p.Quantity</td>
+        <td>@p.Category</td>
+        <td>
+            <a href="/Product/Edit/@p.ProductId">Edit</a> |
+            <a href="/Product/Delete/@p.ProductId">Delete</a>
+        </td>
+    </tr>
+}
+</table>
